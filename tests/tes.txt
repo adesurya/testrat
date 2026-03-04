@@ -1,0 +1,658 @@
+    1  lol
+    2  exit
+    3  exit
+    4  exit
+    5  ps -waxuff
+    6  w
+    7  ls
+    8  ls -al
+    9  php -v
+   10  yum -y install yum-utils
+   11  ifconfig 
+   12  cirf
+   13  dir
+   14  pip
+   15  history 
+   16  ls
+   17  ls -al
+   18  ls -al /
+   19  ls -al
+   20  cd /var/www/505ai.io
+   21  ls -la
+   22  chown -R nginx:nginx /var/www/505ai.io
+   23  ip a
+   24  nmcli connection modify Wired\ connection\ 1 connection.id ens224
+   25  nmcli connection modify ens224 ipv4.addresses 10.0.0.67/24
+   26  nmcli connection modify ens224 ipv4.method manual 
+   27  nmcli device up ens224 
+   28  ip a
+   29  ls -la
+   30  chown -R nginx:nginx 505ai.io/
+   31  cd /var/www/505ai.io/
+   32  chown -R nginx:nginx 505ai.io/
+   33  chown -R nginx:nginx /var/www/505ai.io/
+   34  systemctl restart nginx
+   35  systemctl restart php-fpm
+   36  php artisan cache:clear
+   37  cd ..
+   38  ls -la
+   39  chown -R nginx:nginx api.505ai.io
+   40  nginx -t
+   41  systemctl restart nginx
+   42  nginx -t
+   43  cd /etc/nginx/
+   44  dir
+   45  cat /etc/nginx/conf.d/api.505ai.io.conf 
+   46  cat /etc/nginx/default.d/php.conf
+   47  nano  /etc/nginx/conf.d/api.505ai.io.conf 
+   48  nginx -t
+   49  nano  /etc/nginx/conf.d/api.505ai.io.conf 
+   50  nginx -t
+   51  vi  /etc/nginx/conf.d/api.505ai.io.conf 
+   52  nano  /etc/nginx/conf.d/api.505ai.io.conf 
+   53  nginx -t
+   54  nano  /etc/nginx/conf.d/api.505ai.io.conf 
+   55  nginx -t
+   56  systemctl reload nginx
+   57  systemctl restart nginx
+   58  nginx -t
+   59  systemctl restart nginx
+   60  nginx -t
+   61  systemctl restart nginx
+   62  nginx -t
+   63  systemctl restart nginx
+   64  nginx -t
+   65  systemctl restart nginx
+   66  nginx -t
+   67  ls -la
+   68  cd /var/www/505ai.io
+   69  ls -la
+   70  chown -R nginx:nginx /var/www/505ai.io
+   71  systemctl restart nginx
+   72  ls
+   73  nginx -t
+   74  systemctl restart nginx
+   75  cd /var/www/api.505ai.io/
+   76  composer require fruitcake/laravel-cors
+   77  composer require fruitcake/laravel-cors -w
+   78  systemctl restart nginx
+   79  nginx -t
+   80  systemctl restart nginx
+   81  nginx -t
+   82  systemctl restart nginx
+   83  nginx -t
+   84  systemctl restart nginx
+   85  nginx -t
+   86  systemctl restart nginx
+   87  nginx -t
+   88  systemctl restart nginx
+   89  nginx -t
+   90  systemctl restart nginx
+   91  cd /var/www/api.505ai.io/
+   92  php artisan cache:clear
+   93  systemctl restart nginx
+   94  nginx -t
+   95  systemctl restart nginx
+   96  nginx -t
+   97  systemctl restart nginx
+   98  exit
+   99  cd /var/www
+  100  ls -la
+  101  chown -R www-data:www-data api.505ai.io/
+  102  chown -R nginx:nginx api.505ai.io/
+  103  ls -al
+  104  cd /var/www/
+  105  ls -al
+  106  cd /var/www/
+  107  cd api.505ai.io/
+  108  ls -al
+  109  nano config/database.php 
+  110  nano .env 
+  111  cd /var/www
+  112  ls -al
+  113  sudo -Hu nginx cat ~
+  114  sudo -Hu nginx "cat ~"
+  115  sudo -Hu nginx "whoami"
+  116  sudo -Hu nginx "ls -al ~"
+  117  dnf module list nodejs
+  118  git
+  119  nano /etc/nginx/conf.d/505ai.io.conf 
+  120  /etc/init.d/nginx restart
+  121  systemctl status nginx.service
+  122  systemctl restart nginx.service
+  123  systemctl status nginx.service
+  124  nano /etc/nginx/conf.d/505ai.io.conf 
+  125  systemctl restart nginx.service
+  126  nano /etc/nginx/conf.d/505ai.io.conf 
+  127  systemctl restart nginx.service
+  128  nano /etc/nginx/conf.d/505ai.io.conf 
+  129  systemctl restart nginx.service
+  130  nano /etc/nginx/conf.d/505ai.io.conf 
+  131  systemctl restart nginx.service
+  132  nano /etc/nginx/conf.d/505ai.io.conf 
+  133  systemctl restart nginx.service
+  134  nano /etc/nginx/conf.d/505ai.io.conf 
+  135  systemctl restart nginx.service
+  136  nano /etc/nginx/conf.d/505ai.io.conf 
+  137  systemctl restart nginx.service
+  138  nano /etc/nginx/conf.d/api.505ai.io.conf 
+  139  nano /etc/nginx/conf.d/505ai.io.conf 
+  140  systemctl restart nginx.service
+  141  nano /etc/nginx/conf.d/505ai.io.conf 
+  142  systemctl restart nginx.service
+  143  nano /etc/nginx/conf.d/505ai.io.conf 
+  144  systemctl restart nginx.service
+  145  nano /etc/nginx/conf.d/505ai.io.conf 
+  146  systemctl restart nginx.service
+  147  nano /etc/nginx/conf.d/505ai.io.conf 
+  148  systemctl restart nginx.service
+  149  nano /etc/nginx/conf.d/505ai.io.conf 
+  150  systemctl restart nginx.service
+  151  nano /etc/nginx/conf.d/505ai.io.conf 
+  152  systemctl restart nginx.service
+  153  cd /var/www
+  154  ls -al
+  155  cat api.505ai.io/.env 
+  156  cp -R api.505ai.io api
+  157  ls -al
+  158  nano api/.env 
+  159  nano /etc/nginx/conf.d/505ai.io.conf 
+  160  systemctl restart nginx.service
+  161  nano /etc/nginx/conf.d/505ai.io.conf 
+  162  systemctl restart nginx.service
+  163  nano /etc/nginx/conf.d/505ai.io.conf 
+  164  nano api/.env 
+  165  cd /var/www/
+  166  cd api
+  167  php artisan cache:clear
+  168  php artisan config:cache
+  169  pwd
+  170  nano /etc/nginx/conf.d/505ai.io.conf 
+  171  systemctl restart nginx.service
+  172  nano /etc/nginx/conf.d/505ai.io.conf 
+  173  systemctl restart nginx.service
+  174  ls -al
+  175  nano .env
+  176  nano /etc/nginx/conf.d/api.505ai.io.conf 
+  177  nano /etc/nginx/conf.d/505ai.io.conf 
+  178  nano /etc/nginx/conf.d/api.505ai.io.conf 
+  179  systemctl restart nginx.service
+  180  nano /etc/nginx/conf.d/505ai.io.conf 
+  181  systemctl restart nginx.service
+  182  nano /etc/nginx/conf.d/505ai.io.conf 
+  183  nano /var/www/api/composer.json 
+  184  nano /etc/nginx/conf.d/505ai.io.conf 
+  185  systemctl restart nginx.service
+  186  nano /etc/nginx/conf.d/505ai.io.conf 
+  187  systemctl restart nginx.service
+  188  systemctl status nginx.service
+  189  nano /etc/nginx/conf.d/505ai.io.conf 
+  190  systemctl status nginx.service
+  191  systemctl restart nginx.service
+  192  nano /etc/nginx/conf.d/505ai.io.conf 
+  193  php -v
+  194  nano /etc/nginx/conf.d/505ai.io.conf 
+  195  systemctl restart nginx.service
+  196  nano .env 
+  197  nano public/index.php 
+  198  tail -f /var/log/nginx/error.log
+  199  nano /etc/nginx/conf.d/505ai.io.conf 
+  200  systemctl restart nginx.service
+  201  nano /etc/nginx/conf.d/505ai.io.conf 
+  202  cd /var/www/
+  203  ls -al
+  204  nano /etc/nginx/conf.d/505ai.io.conf 
+  205  systemctl restart nginx.service
+  206  ls
+  207  cd
+  208  cd /var
+  209  ls
+  210  cd www
+  211  ls
+  212  cd api
+  213  ls
+  214  cd database
+  215  ls
+  216  cd ..
+  217  ls
+  218  cd app
+  219  ls
+  220  cd ..
+  221  ls
+  222  cd resources/
+  223  ls
+  224  cd ..
+  225  ls
+  226  cd config
+  227  ls
+  228  cat database.php 
+  229  ls
+  230  cd ..
+  231  ls
+  232  cd database
+  233  ls
+  234  cat database.sqlite 
+  235  cd ..
+  236  ls
+  237  cd app
+  238  ls
+  239  cd http
+  240  ls
+  241  cd Http/
+  242  ls
+  243  cd Requests/
+  244  ls
+  245  ls -al
+  246  cd ..
+  247  ls -al
+  248  cd ..
+  249  ls -al
+  250  ccat .env
+  251  cat .env
+  252  cd /var/www
+  253  ls -la
+  254  cd api.505ai.io/
+  255  ls -la
+  256  clear
+  257  php artisan cache::clear
+  258  php artisan cache:clear
+  259  clear
+  260  exit
+  261  exit
+  262  ls
+  263  cd var
+  264  cd /var
+  265  ls
+  266  cd www
+  267  ls
+  268  cd 505ai.io/
+  269  ls
+  270  cd ..
+  271  ls
+  272  cd api
+  273  ls
+  274  cd ..
+  275  la
+  276  ls
+  277  cd 505ai.io/
+  278  ls
+  279  cd database
+  280  ls
+  281  clear
+  282  ls
+  283  cd ..
+  284  ls
+  285  cd ..
+  286  ls
+  287  cd var
+  288  cd ..
+  289  ls
+  290  cd usr
+  291  ls
+  292  cd bin
+  293  ls
+  294  cd ..
+  295  ls
+  296  cd home
+  297  ls
+  298  cd ..
+  299  ls
+  300  cd var
+  301  ls
+  302  cd www
+  303  ls
+  304  cd 505ai.io
+  305  ls
+  306  cd database
+  307  ls
+  308  cat database.sqlite 
+  309  cd ..
+  310  ls
+  311  cd app
+  312  ls
+  313  cd http
+  314  cd Http/
+  315  ls
+  316  cd Controllers/
+  317  ls
+  318  cat CitizenController.php 
+  319  ls
+  320  cd ..
+  321  ls
+  322  cd ..
+  323  ls
+  324  cd Supports/
+  325  ls
+  326  cat Dukcapil.php 
+  327  ks
+  328  ls
+  329  clear
+  330  ls
+  331  cat Dukcapil.php 
+  332  lsnrctl status
+  333  ls
+  334  sudo systemctl status httpd
+  335  sudo systemctl start httpd
+  336  sudo systemctl status httpd
+  337  clear
+  338  sudo systemctl status httpd
+  339  sudo systemctl enable httpd
+  340  sudo tail -f /var/log/httpd/access_log
+  341  sudo tail -f /var/log/httpd/error_log
+  342  clear
+  343  sudo nano /etc/httpd/conf/httpd.conf
+  344  reboot
+  345  exit
+  346  sudo systemctl status httpd
+  347  sudo systemctl enable httpd
+  348  sudo systemctl status httpd
+  349  sudo systemctl start httpd
+  350  systemctl status httpd.service
+  351  ls
+  352  sudo systemctl enable httpd
+  353  sudo systemctl start httpd
+  354  journalctl -xe
+  355  sudo netstat -tuln | grep :80
+  356  sudo lsof -i :80
+  357  lsnrctl status
+  358  sudo systemctl enable httpd
+  359  sudo systemctl status httpd
+  360  sudo netstat -tuln | grep :80
+  361  sudo lsof -i :80
+  362  systemctl stop nginx
+  363  sudo systemctl start httpd
+  364  sudo systemctl status httpd
+  365  sudo lsof -i :80
+  366  sudo netstat -tuln | grep :80
+  367  sudo systemctl enable httpd
+  368  sudo systemctl status httpd
+  369  sudo systemctl start nginx
+  370  sudo systemctl stop httpd
+  371  sudo systemctl start nginx
+  372  sudo systemctl start httpd
+  373  systemctl status httpd.service
+  374  cd /etc/httpd
+  375  ls
+  376  cd conf
+  377  ls
+  378  nano httpd.conf
+  379  sudo systemctl start httpd
+  380  sudo systemctl stop httpd
+  381  nano httpd.conf
+  382  sudo systemctl stop httpd
+  383  sudo systemctl stop nginx
+  384  sudo systemctl start httpd
+  385  systemctl status nginx
+  386  systemctl status httpds
+  387  systemctl status httpd
+  388  sudo systemctl stop httpd
+  389  sudo systemctl start nginx
+  390  sudo systemctl status nginx
+  391  curl -i http://localhost
+  392  status nginx
+  393  systemctl status nginx
+  394  ls
+  395  cd ..
+  396  ls
+  397  cd ..
+  398  ls
+  399  cd..
+  400  ls
+  401  cd ..
+  402  ls
+  403  cd usr
+  404  ls
+  405  cd var
+  406  cd ..
+  407  ls
+  408  cd var
+  409  ls
+  410  cd adm
+  411  ls
+  412  cd ..
+  413  ls
+  414  cd account
+  415  ls
+  416  cat pacct
+  417  cd pacct
+  418  cat pacct
+  419  ls
+  420  cd ..
+  421  ls
+  422  cd cd www
+  423  ls
+  424  cd www
+  425  ls
+  426  cd api.505ai.io/
+  427  ls
+  428  cd config
+  429  ls
+  430  cat session.php 
+  431  ls
+  432  cd ..
+  433  ls
+  434  cd database
+  435  ls
+  436  cd ..
+  437  ls
+  438  cd app
+  439  ls
+  440  cd http
+  441  cd Htpp
+  442  cd Http
+  443  ls
+  444  cd requests
+  445  ls
+  446  cd ..
+  447  ls
+  448  cd ..
+  449  ls
+  450  cd public
+  451  ls
+  452  cd ..
+  453  ls
+  454  cd app
+  455  ls
+  456  cd Listeners/
+  457  ls
+  458  cd ..
+  459  cd Providers
+  460  ls
+  461  cat AppServiceProvider.php 
+  462  ls
+  463  cd ..
+  464  ls
+  465  cd ..
+  466  ls
+  467  clear
+  468  ls
+  469  cd routes
+  470  ls
+  471  cat apo.php
+  472  cat api.php
+  473  ls
+  474  cat web.php
+  475  ls
+  476  cat console.php
+  477  cat web.php | grep company
+  478  ls
+  479  cat auth.php
+  480  clear
+  481  ls
+  482  cat console.php
+  483  cat web.php
+  484  nano
+  485  ls
+  486  nano web.php
+  487  cd ..
+  488  ls
+  489  cd app
+  490  ls
+  491  cd Http
+  492  ls
+  493  cd Controllers/
+  494  ls
+  495  nano CompanyController.php 
+  496  ls
+  497  cd Auth
+  498  ls
+  499  nano AuthenticatedSessionController.php 
+  500  ls
+  501  cd ..
+  502  ls
+  503  nano Controller.php 
+  504  ls
+  505  nano GojekController.php 
+  506  ls
+  507  nano CompanyController.php 
+  508  ls
+  509  cat Ap2Controller.php 
+  510  ls
+  511  nano Ap2Controller.php 
+  512  ls
+  513  cd Log
+  514  ls
+  515  nano AuthController.php 
+  516  ls
+  517  nano ActivityController.php 
+  518  ls
+  519  cd ..
+  520  ls
+  521  cd ..
+  522  ls
+  523  cd Controllers/
+  524  ls
+  525  Nano CompanyController.php 
+  526  nano CompanyController.php 
+  527  cd ..
+  528  ls
+  529  cd ..
+  530  ls
+  531  cd Models
+  532  ls
+  533  nano Company.php 
+  534  ls
+  535  nano AuthenticationLog.php 
+  536  ls
+  537  nano User.php 
+  538  ls
+  539  cd ..
+  540  ls
+  541  history
+  542  clear
+  543  ls
+  544  cd ..
+  545  ls
+  546  nano composer.
+  547  nano composer.json 
+  548  ls
+  549  cd config
+  550  ls
+  551  cat sanctum.php 
+  552  ls
+  553  lss
+  554  cat database.php
+  555  nano database.php 
+  556  ls
+  557  nano oss.php 
+  558  ls
+  559  cat oss.php
+  560  ls
+  561  nano app.php
+  562  ls
+  563  nano auth.php
+  564  ls
+  565  nano session.php 
+  566  ls
+  567  nano services.php
+  568  ls
+  569  nano oss.php
+  570  ls
+  571  cd ..
+  572  ls
+  573  cd ..
+  574  ls
+  575  cd 505ai.io/
+  576  ls
+  577  cd app
+  578  ls
+  579  cd Http
+  580  ls
+  581  cd Controllers/
+  582  ls
+  583  nano CompanyController.php 
+  584  ls
+  585  cd Auth
+  586  ls
+  587  nano AuthenticatedSessionController.php 
+  588  cd ..
+  589  ls
+  590  cd..
+  591  ls
+  592  cd ..
+  593  ls
+  594  cd ..
+  595  ls
+  596  cd ..
+  597  ls
+  598  cd ..
+  599  ls
+  600  cd api.505ai.io/
+  601  ls
+  602  clear
+  603  ls -la
+  604  cat .env
+  605  nano .env
+  606  cd ..
+  607  ls
+  608   cd..
+  609  ls
+  610  cd ..
+  611  ls
+  612  cd ..
+  613  ls
+  614  cd ..
+  615  ls
+  616  cd ..
+  617  ls
+  618  clear
+  619  ls
+  620  cd var
+  621  ls
+  622  cd account
+  623  ls
+  624  cat pacct 
+  625  cd ..
+  626  history
+  627  cd ..
+  628  ls
+  629  cd api.505ai.io
+  630  cd home
+  631  ls
+  632  cd usr
+  633  cd ..
+  634  cd usr
+  635  ls
+  636  cd bin
+  637  ls
+  638  cd ..
+  639  ls
+  640  cd ..
+  641  ls
+  642  cd var
+  643  ls
+  644  cd www
+  645  ls
+  646  cd api.505ai.io/
+  647  ls
+  648  ls -li
+  649  cat .env
+  650  nano .env
+  651  history
+  652  nano history
+  653  cat history
+  654  history
+  655  ls
+  656  cd tests
+  657  ls
+  658  history > tes.txt
